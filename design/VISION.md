@@ -1,35 +1,40 @@
-# Slots: vision
+# slots: vision
 
-Why this mod exists and what comes first. With `FUNCTIONAL.md` (what) and
-`TECHNICAL.md` (how) it is this mod's spec chain, in that order of truth.
+Slots is for the members of a group who want to meet: it shows the times they can all make,
+computed from each member's own statements, unlike a poll service that holds everybody's answers
+in the middle.
 
 ## Why
 
-Finding a time to meet is the smallest real act of shared intention: each
-person knows only their own week, and the group needs the overlap. Today a
-poll service in the middle holds everybody's calendar answers. Slots does it
-with no service: each member states their own free times in a circle, and
-each member's watane computes the overlap.
+Finding a time to meet is the smallest real act of shared intention: each person knows only their
+own week, and the group needs the overlap. Today a poll service in the middle holds everybody's
+calendar answers. Slots does it with no service: each member states their own free times in the
+group, and each member's own copy computes the overlap.
 
 ## Goals
 
-- **S1 Overlap without a middle.** The common free times of a circle, from
-  each member's own statements, with no poll server.
-- **S2 Near misses.** The times that all but one member can make, with the
-  one who cannot, so the group can ask that person.
-- **S3 Seconds to answer.** A member answers a poll by clicking hours and
-  pressing share once.
+- **S1 Overlap without a middle.** The common free times of a group, from each member's own
+  statements, with no poll server.
+- **S2 Near misses.** The times that all but one member can make, with the one who cannot, so the
+  group can ask that person.
+- **S3 Seconds to answer.** A member answers a poll by clicking hours and pressing share once.
 - **S4 Time zones are invisible.** Each member sees times in their own zone.
-
-## Order of work
-
-1. A poll over a range of days, hours per member, the common and near-miss
-   views. This is the first slice of circle too.
-2. "If need be" as a second answer, ranked below "yes".
-3. Import free times from a calendar file the member picks.
 
 ## Non-goals
 
-- Not a calendar. Slots never books, invites or reminds.
-- No vote that picks a time for the group; the convener says the time in
-  words, outside slots, or in a later `slots.decided` statement.
+- **VB1** Not a calendar: slots never books, invites or reminds.
+- **VB2** No vote that picks a time for the group: the convener says the time in words, outside
+  slots.
+
+## Priorities
+
+1. A member sees the common free times and the near misses of a group over a range of days, after
+   each member answered by clicking hours (S1, S2, S3, S4).
+2. A member answers "if need be" for a time, ranked below yes (S1, S2).
+3. A member brings in their free times from a calendar file they pick (S3).
+
+## Success
+
+- In a group whose members live in different time zones, each member answers a poll by clicking
+  hours and sharing once, and every member sees the same common times and near misses, each in
+  their own zone, with no server holding the answers.
