@@ -13,12 +13,12 @@ group, and each member's own copy computes the overlap.
 
 ## Goals
 
-- **S1 Overlap without a middle.** The common free times of a group, from each member's own
+- **V1 Overlap without a middle.** The common free times of a group, from each member's own
   statements, with no poll server.
-- **S2 Near misses.** The times that all but one member can make, with the one who cannot, so the
+- **V2 Near misses.** The times that all but one member can make, with the one who cannot, so the
   group can ask that person.
-- **S3 Seconds to answer.** A member answers a poll by clicking hours and pressing share once.
-- **S4 Time zones are invisible.** Each member sees times in their own zone.
+- **V3 Seconds to answer.** A member answers a poll by clicking hours and pressing share once.
+- **V4 Time zones are invisible.** Each member sees times in their own zone.
 
 ## Non-goals
 
@@ -29,9 +29,9 @@ group, and each member's own copy computes the overlap.
 ## Priorities
 
 1. A member sees the common free times and the near misses of a group over a range of days, after
-   each member answered by clicking hours (S1, S2, S3, S4).
-2. A member answers "if need be" for a time, ranked below yes (S1, S2).
-3. A member brings in their free times from a calendar file they pick (S3).
+   each member answered by clicking hours (V1, V2, V3, V4).
+2. A member answers "if need be" for a time, ranked below yes (V1, V2).
+3. A member brings in their free times from a calendar file they pick (V3).
 
 ## Success
 

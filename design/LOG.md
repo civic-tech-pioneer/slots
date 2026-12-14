@@ -2,6 +2,16 @@
 
 A record, newest first: never cite it as a rule.
 
+## 2026-12-14: goal ids renamed to V-ids
+
+Merlijn decided 2026-12-14 that goal ids that are not V-shaped become `V<n>`, keeping each number,
+so that spec-lint sees the goals (M3, M5). Every citation is updated in the same change.
+
+- V1 was S1
+- V2 was S2
+- V3 was S3
+- V4 was S4
+
 ## 2026-12-14: vision on the project template (proposed, awaiting the human)
 
 The vision rewritten from the project VISION template of the spec skills (plugin 0.1.35). Each
