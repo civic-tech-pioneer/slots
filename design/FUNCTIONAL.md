@@ -15,12 +15,20 @@ FUNCTIONAL.md` section 1) hold here too.
 
 ## 2. Requirements
 
+### 2.1 Polls (serves S1)
+
 - **F-POLL-1** A member starts a poll in a circle with a title, a first and last day, daily hours and a slot length.
 - **F-POLL-2** Every member of the circle sees the poll once it is read.
 - **F-POLL-3** The poll's starter can close it. A closed poll takes no new answers and shows its last views.
+
+### 2.2 Answers (serves S3)
+
 - **F-ANS-1** A member answers by toggling slots in a grid of the poll. Each toggle shows at once as a draft.
-- **F-ANS-2** The member shares their answers with one confirmation (circle F-STA-2).
+- **F-ANS-2** The member shares their answers with one confirmation (circle `F-STA-2`).
 - **F-ANS-3** A member can change an answer at any time while the poll is open. Only the newest counts.
+
+### 2.3 Views (serves S1, S2, S4)
+
 - **F-VIEW-1** The poll shows the common slots, the near misses with the missing member, and per slot how many members said yes.
 - **F-VIEW-2** Every view counts only members who answered at least once, and shows who has not answered yet.
 - **F-VIEW-3** A member can filter the views to their own working hours, without changing their answers.

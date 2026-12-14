@@ -5,6 +5,8 @@ How slots does what `FUNCTIONAL.md` says, on `../circle`'s interface
 
 ## 1. Kinds
 
+Realises: F-POLL-1, F-POLL-3, F-ANS-2, F-ANS-3
+
 | Kind | Subject | Value | Author |
 |---|---|---|---|
 | `slots.poll` | poll id (random) | title, first day, last day, daily hours, slot length, zone of the starter | the starter |
@@ -16,6 +18,8 @@ one statement per slot: a share is then one statement, the newest replaces
 the old exactly, and retracting a slot is just a smaller set.
 
 ## 2. The view
+
+Realises: F-VIEW-*
 
 A pure function of `current(circle, "slots.*")`:
 
@@ -38,6 +42,8 @@ statement.
 
 ## 3. Parts
 
+Realises: F-POLL-2, F-ANS-1, F-ANS-2
+
 - Logic: validates kinds, computes the view, holds working hours.
 - Page: the grid, the draft marks, the three views.
 - Grants: `circle` calls and its `changed` event; private storage. No
@@ -45,10 +51,16 @@ statement.
 
 ## 4. Tests
 
+Realises: – (the requirements' tests: F-VIEW-5 and the kinds' rules)
+
 Contract tests fake `circle` with fixtures of statements: order
 independence (F-VIEW-5) by feeding the same statements in every order, the
 near-miss member, a closed poll ignoring later answers, a `slots.close`
 from a non-starter being ignored.
+
+## Not designed yet
+
+None: every requirement has a section above.
 
 ## 5. Open questions
 
