@@ -9,7 +9,7 @@ FUNCTIONAL.md` section 1) hold here too.
 |---|---|
 | poll | A question "when can we meet?" in a circle, over a range of days and a slot length. |
 | slot | One period of a poll, such as Tuesday 14:00 to 15:00. |
-| answer | A member's yes, or (stage 2) if need be, for one slot. No answer means no. |
+| answer | A member's yes for one slot. No answer means no. |
 | common | The slots every member answered yes. |
 | near miss | The slots all but one member answered yes, with that member named. |
 
@@ -48,3 +48,8 @@ common slots.
 **Carol is the near miss.** Carol answers late and misses one of the two.
 That slot moves to near misses with "Carol" next to it. Alice asks Carol in
 their chat; Carol changes her answer, shares, and the slot comes back.
+
+## Later
+
+- An answer "if need be" for a slot, ranked below yes.
+- Free times imported from a calendar file the member picks.

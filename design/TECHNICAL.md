@@ -64,5 +64,11 @@ None: every requirement has a section above.
 
 ## 5. Open questions
 
-- **Q1** Is a `slots.decided` statement worth having in stage 1, or does
-  the starter just say the time in words? Default: words.
+- **Q1** Is a `slots.decided` statement worth having, or does the starter
+  just say the time in words? Default: words.
+- **Q2** This design is written on the interface of the earlier `circle`
+  draft. A circle is now a shared space of `../attitudes`
+  (`../attitudes/design/TECHNICAL.md` section 8), and a statement reads as
+  an attitude. Options: rewrite the kinds and the view on attitudes' shared
+  space; keep circle. Default: rewrite on attitudes when slots is picked up.
+  Owner: the human.
