@@ -1,0 +1,7 @@
+# <project>/factory/config.toml: the factory's settings for this project (.claude/factory/README.md).
+# slots is parked: it has no build yet, only its spec chain.
+
+# The spec documents (the spec skills' references/links.md): spec-lint reads them. levels: the
+# project's VISION, FUNCTIONAL and TECHNICAL, highest first.
+[spec]
+levels = ["design/VISION.md", "design/FUNCTIONAL.md", "design/TECHNICAL.md"]

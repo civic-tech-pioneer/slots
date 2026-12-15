@@ -31,4 +31,5 @@ Part of the collective-capabilities stack in the watane-mods collection:
 - **Open questions** are the `Q<n>` items in `design/TECHNICAL.md`. Those
   that go against a vision or weaken a security check are the human's; a
   slice that depends on one waits for the answer.
-- **Contracts:** the three `design/` files and this one. There are no records yet.
+- **Contracts:** the three `design/` files and this one. **Records:** `design/LOG.md` (spec
+  changes) and `design/NOTES.md` (why it is shaped as it is); read them for why, never cite them.
