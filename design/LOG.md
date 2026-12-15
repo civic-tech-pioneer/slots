@@ -2,6 +2,12 @@
 
 A record, newest first: never cite it as a rule.
 
+## 2026-12-15: vision proposals approved
+
+Merlijn, asked to approve the vision wording of the open spec rollout PRs: "merge all of them"
+
+- proposed for VISION: the rewrite of 2026-12-14 (answer: yes, 2026-12-15)
+
 ## 2026-12-14: goal ids renamed to V-ids
 
 Merlijn decided 2026-12-14 that goal ids that are not V-shaped become `V<n>`, keeping each number,
